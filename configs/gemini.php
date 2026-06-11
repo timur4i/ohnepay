@@ -1,6 +1,6 @@
 <?php
 
-define('GEMINI_API_KEY', '***');
+define('GEMINI_API_KEY', "***");
 
 //                   gemini-2.5-flash-lite — 15 запросов/мин, 1000/день.
 define('GEMINI_MODEL', 'gemini-2.5-flash');
